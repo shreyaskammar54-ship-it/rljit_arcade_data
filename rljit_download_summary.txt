@@ -1,0 +1,41 @@
+RLJIT DOCUMENT DOWNLOAD SUMMARY
+========================================
+Files attempted:        364
+Downloaded:             352
+Duplicates skipped:     1
+Oversized skipped:      3
+Failed:                 8
+Errors logged:          8
+Total disk space used:  1,016,284,486 bytes (969.20 MB)
+manifest_disk_mismatch: 0
+extra_files_on_disk:    0
+
+BREAKDOWN BY FOLDER:
+  about_leadership: 3 files (6.48 MB)
+  academics: 69 files (173.61 MB)
+  departments/AIML/achievements_and_news: 1 files (0.17 MB)
+  departments/AIML/faculty_profiles: 15 files (4.33 MB)
+  departments/AlliedSciences/achievements_and_news: 2 files (6.66 MB)
+  departments/AlliedSciences/faculty_profiles: 18 files (4.20 MB)
+  departments/AlliedSciences/labs_and_publications: 2 files (0.45 MB)
+  departments/CSE/achievements_and_news: 1 files (6.12 MB)
+  departments/CSE/faculty_profiles: 24 files (21.40 MB)
+  departments/CSE/labs_and_publications: 2 files (1.37 MB)
+  departments/Cybersecurity/achievements_and_news: 1 files (0.41 MB)
+  departments/Cybersecurity/faculty_profiles: 3 files (0.48 MB)
+  departments/DataScience/achievements_and_news: 3 files (0.26 MB)
+  departments/DataScience/faculty_profiles: 7 files (1.59 MB)
+  departments/ECE/achievements_and_news: 4 files (20.39 MB)
+  departments/ECE/faculty_profiles: 12 files (7.43 MB)
+  departments/ECE/labs_and_publications: 1 files (0.58 MB)
+  departments/MBA/achievements_and_news: 7 files (13.58 MB)
+  departments/MBA/faculty_profiles: 1 files (0.32 MB)
+  departments/MBA/labs_and_publications: 1 files (0.50 MB)
+  departments/ME/achievements_and_news: 7 files (7.22 MB)
+  departments/ME/faculty_profiles: 11 files (2.21 MB)
+  departments/ME/labs_and_publications: 1 files (2.68 MB)
+  departments/MTech/faculty_profiles: 9 files (2.92 MB)
+  facilities: 12 files (17.92 MB)
+  governance: 114 files (439.90 MB)
+  news_and_events: 10 files (191.51 MB)
+  student_support: 11 files (34.54 MB)

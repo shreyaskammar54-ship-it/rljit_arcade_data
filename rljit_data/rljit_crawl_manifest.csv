@@ -1,0 +1,9 @@
+agent_id,pages_assigned,pages_succeeded,pages_failed,rows_written,output_files
+Agent-A,11,11,0,20,rljit_about_leadership.csv
+Agent-B,9,9,0,217,rljit_departments_overview.csv;rljit_departments_faculty.csv;rljit_departments_labs.csv;rljit_departments_news.csv
+Agent-C,7,7,0,7,rljit_facilities.csv
+Agent-D,8,8,0,8,rljit_student_support.csv
+Agent-E,4,4,0,47,rljit_academics.csv
+Agent-F,3,3,0,96,rljit_governance.csv
+Agent-G,2,2,0,296,rljit_news_announcements.csv
+Agent-H,7,7,0,7,rljit_contact_admissions.csv
